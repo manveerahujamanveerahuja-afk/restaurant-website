@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Royal Spice Kitchen | Authentic Royal Flavors</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&amp;family=Montserrat:wght@400;600;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&amp;family=Playfair+Display:wght@100..900&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "surface-container": "#201f1f",
+                      "primary-container": "#c41e3a",
+                      "surface-container-low": "#1c1b1b",
+                      "on-primary": "#680016",
+                      "surface-variant": "#353534",
+                      "surface-container-lowest": "#0e0e0e",
+                      "secondary-fixed": "#ffe088",
+                      "on-primary-fixed": "#40000a",
+                      "on-surface-variant": "#e3bebd",
+                      "surface-container-highest": "#353534",
+                      "tertiary-fixed": "#e2e2e2",
+                      "primary-fixed": "#ffdad9",
+                      "on-tertiary-fixed": "#1a1c1c",
+                      "on-background": "#e5e2e1",
+                      "on-tertiary-fixed-variant": "#454747",
+                      "on-primary-container": "#ffdada",
+                      "background": "#131313",
+                      "on-secondary-fixed": "#241a00",
+                      "on-secondary-container": "#342800",
+                      "tertiary-container": "#636565",
+                      "inverse-primary": "#ba1434",
+                      "surface": "#131313",
+                      "surface-tint": "#ffb3b4",
+                      "on-secondary-fixed-variant": "#574500",
+                      "inverse-surface": "#e5e2e1",
+                      "inverse-on-surface": "#313030",
+                      "tertiary": "#c6c6c7",
+                      "outline-variant": "#5b4040",
+                      "on-secondary": "#3c2f00",
+                      "error": "#ffb4ab",
+                      "primary-fixed-dim": "#ffb3b4",
+                      "surface-container-high": "#2a2a2a",
+                      "on-error-container": "#ffdad6",
+                      "surface-bright": "#393939",
+                      "on-surface": "#e5e2e1",
+                      "secondary-fixed-dim": "#e9c349",
+                      "on-error": "#690005",
+                      "secondary": "#e9c349",
+                      "outline": "#aa8989",
+                      "primary": "#ffb3b4",
+                      "error-container": "#93000a",
+                      "on-primary-fixed-variant": "#920023",
+                      "surface-dim": "#131313",
+                      "on-tertiary": "#2f3131",
+                      "on-tertiary-container": "#e3e3e3",
+                      "tertiary-fixed-dim": "#c6c6c7",
+                      "secondary-container": "#af8d11"
+              },
+              "borderRadius": {
+                      "sm": "0.25rem",
+                      "DEFAULT": "0.5rem",
+                      "md": "0.75rem",
+                      "lg": "1rem",
+                      "xl": "1.5rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "margin-desktop": "64px",
+                      "section-gap": "120px",
+                      "margin-mobile": "20px",
+                      "gutter": "24px",
+                      "container-max": "1280px",
+                      "unit": "8px"
+              },
+              "fontFamily": {
+                      "headline-xl": ["Playfair Display"],
+                      "body-md": ["Montserrat"],
+                      "headline-md": ["Playfair Display"],
+                      "body-lg": ["Montserrat"],
+                      "headline-lg-mobile": ["Playfair Display"],
+                      "headline-sm": ["Playfair Display"],
+                      "headline-lg": ["Playfair Display"],
+                      "label-md": ["Montserrat"]
+              },
+              "fontSize": {
+                      "headline-xl": ["64px", {"lineHeight": "72px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "headline-md": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                      "headline-lg-mobile": ["36px", {"lineHeight": "44px", "fontWeight": "700"}],
+                      "headline-sm": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "headline-lg": ["48px", {"lineHeight": "56px", "fontWeight": "700"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.05em", "fontWeight": "600"}]
+              }
+            },
+          },
+        }
+    </script>
+<style>
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            background-color: #131313;
+            color: #e5e2e1;
+            font-family: 'Montserrat', sans-serif;
+            overflow-x: hidden;
+        }
+        .glass-card {
+            background: rgba(20, 20, 20, 0.6);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border: 1px solid rgba(233, 195, 73, 0.2);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.5);
+            transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        .glass-card-hover:hover {
+            border-color: rgba(233, 195, 73, 0.45);
+            transform: translateY(-4px);
+            box-shadow: 0 24px 50px rgba(233, 195, 73, 0.05), 0 20px 40px rgba(0, 0, 0, 0.6);
+        }
+        .masonry-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            grid-auto-rows: 200px;
+            gap: 24px;
+        }
+        @media (min-width: 768px) {
+            .masonry-item-tall { grid-row: span 2; }
+            .masonry-item-wide { grid-column: span 2; }
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        /* Custom styled form inputs matching DESIGN.md specs */
+        .royal-input {
+            background-color: #1a1a1a !important;
+            border-width: 0px !important;
+            border-bottom-width: 1px !important;
+            border-color: rgba(233, 195, 73, 0.3) !important;
+            transition: all 0.3s ease;
+        }
+        .royal-input:focus {
+            border-color: rgba(233, 195, 73, 1) !important;
+            outline: none !important;
+            box-shadow: none !important;
+        }
+        /* Custom keyframes for premium hero zoom */
+        @keyframes subtleZoom {
+            0% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        .hero-zoom {
+            animation: subtleZoom 12s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+    </style>
+</head>
+<body class="bg-background selection:bg-primary/30">
+<!-- Top Navigation -->
+<header class="fixed top-0 w-full z-50 bg-surface/80 backdrop-blur-xl border-b border-secondary/20 shadow-xl">
+<nav class="flex justify-between items-center px-6 md:px-margin-desktop h-20 max-w-container-max mx-auto">
+<a class="font-headline-sm text-headline-sm font-bold text-secondary tracking-tight" href="#">Royal Spice Kitchen</a>
+<ul class="hidden md:flex gap-8 items-center">
+<li><a class="font-label-md text-label-md text-secondary border-b-2 border-secondary pb-1 transition-all duration-300" href="#home" id="nav-home">Home</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary pb-1 border-b-2 border-transparent hover:border-secondary transition-all duration-300" href="#menu" id="nav-menu">Menu</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary pb-1 border-b-2 border-transparent hover:border-secondary transition-all duration-300" href="#about" id="nav-about">About</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary pb-1 border-b-2 border-transparent hover:border-secondary transition-all duration-300" href="#gallery" id="nav-gallery">Gallery</a></li>
+<li><a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary pb-1 border-b-2 border-transparent hover:border-secondary transition-all duration-300" href="#contact" id="nav-contact">Contact</a></li>
+</ul>
+<div class="flex items-center gap-4">
+<a href="#reservation" class="bg-primary-container text-white px-6 py-2.5 font-label-md text-label-md rounded-lg hover:bg-[#a8142c] hover:shadow-[0_0_15px_rgba(233,195,73,0.4)] hover:scale-105 transition-all duration-300 active:opacity-80 active:scale-95 shadow-lg hidden sm:block text-center">
+                Reserve Table
+</a>
+<!-- Hamburger Menu Button -->
+<button id="mobile-menu-btn" class="md:hidden flex flex-col justify-center items-center w-10 h-10 border border-secondary/30 rounded-lg bg-surface-container/50 hover:bg-surface-container transition-colors" aria-label="Toggle Menu">
+    <span class="w-5 h-0.5 bg-secondary mb-1.5 transition-transform duration-300" id="hamburger-top"></span>
+    <span class="w-5 h-0.5 bg-secondary mb-1.5 transition-opacity duration-300" id="hamburger-mid"></span>
+    <span class="w-5 h-0.5 bg-secondary transition-transform duration-300" id="hamburger-bottom"></span>
+</button>
+</div>
+</nav>
+
+<!-- Mobile Navigation Drawer -->
+<div id="mobile-drawer" class="fixed inset-0 z-40 translate-x-full transition-transform duration-300 ease-in-out md:hidden" aria-hidden="true">
+    <!-- Backdrop overlay -->
+    <div id="mobile-drawer-overlay" class="absolute inset-0 bg-black/60 backdrop-blur-sm transition-opacity opacity-0 duration-300"></div>
+    <!-- Drawer panel -->
+    <div class="absolute right-0 top-0 bottom-0 w-4/5 max-w-sm bg-surface-container-lowest/95 backdrop-blur-xl border-l border-secondary/20 shadow-2xl p-8 flex flex-col z-50">
+        <div class="flex justify-between items-center mb-12">
+            <span class="font-headline-sm text-headline-sm text-secondary font-bold">Menu</span>
+            <button id="mobile-drawer-close" class="w-10 h-10 flex items-center justify-center border border-secondary/20 rounded-full text-secondary hover:bg-surface-container transition-colors" aria-label="Close Menu">
+                <span class="material-symbols-outlined">close</span>
+            </button>
+        </div>
+        <ul class="flex flex-col gap-6 mb-12">
+            <li><a class="font-label-md text-label-md text-secondary block pb-2 border-b border-secondary/10" href="#home">Home</a></li>
+            <li><a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary block pb-2 border-b border-transparent hover:border-secondary/10 transition-colors" href="#menu">Menu</a></li>
+            <li><a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary block pb-2 border-b border-transparent hover:border-secondary/10 transition-colors" href="#about">About</a></li>
+            <li><a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary block pb-2 border-b border-transparent hover:border-secondary/10 transition-colors" href="#gallery">Gallery</a></li>
+            <li><a class="font-label-md text-label-md text-on-surface-variant hover:text-secondary block pb-2 border-b border-transparent hover:border-secondary/10 transition-colors" href="#contact">Contact</a></li>
+        </ul>
+        <a href="#reservation" id="mobile-drawer-reserve" class="bg-primary-container text-white py-4 rounded-lg text-center font-label-md hover:bg-[#a8142c] transition-colors shadow-lg mt-auto">
+            Reserve Table
+        </a>
+    </div>
+</div>
+</header>
+<main>
+<!-- Hero Section -->
+<section class="relative h-screen flex items-center justify-center overflow-hidden" id="home">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-50 scale-105 hero-zoom" alt="A moody, high-fidelity close-up of a royal Indian banquet table. Intricately plated dishes with vibrant red garnishes and golden spice dust are illuminated by soft, flickering candlelight. The background is a dark, atmospheric restaurant interior with elegant wood textures and subtle glassmorphic reflections. The overall aesthetic is one of exclusive luxury and deep culinary heritage." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBT0__O-GM9Kz_nhuuvZ8mHAKZAE0ZKb6BkpkcVzbpaeChpn1uS_A6EQy_ZxApptnsPZVPSkna011Lg1v_NSmZAl7UGDQld6YjzwvJ9dg1rrKN2LG0AUFqTFqMh2avwA664Bph3dzk-pB-iqQyuMpZ-CGspHK6Zn4fHj-pG60wVGL6h69COCv3ReZUKNh4Bl93IintBWsz4Olw3pmq16Zqn1I7vPzv0CmTKXCJf3GbyU4lnL_YgwNZFbfk4IIEXF6hMK0id7xkcbF8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 text-center px-margin-mobile md:px-margin-desktop max-w-4xl">
+<h1 class="font-headline-xl text-headline-xl mb-6 text-white drop-shadow-2xl">Experience Authentic Flavors Like Never Before</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-10 max-w-2xl mx-auto">A culinary journey through royal traditions and modern spice, crafted for the most discerning palates.</p>
+<div class="flex flex-col sm:flex-row gap-6 justify-center">
+<a href="#reservation" class="bg-primary-container text-white px-8 py-4 font-label-md text-label-md rounded-lg shadow-[0_0_20px_rgba(196,30,58,0.4)] hover:bg-[#a8142c] hover:shadow-[0_0_20px_rgba(233,195,73,0.5)] hover:scale-105 transition-all duration-300 active:scale-95 text-center">
+                        Reserve Table
+                    </a>
+<a href="#menu" class="border border-secondary text-secondary px-8 py-4 font-label-md text-label-md rounded-lg hover:bg-secondary hover:text-[#131313] hover:scale-105 transition-all duration-300 active:scale-95 text-center">
+                        View Menu
+                    </a>
+</div>
+</div>
+</section>
+<!-- About Section -->
+<section class="py-section-gap px-6 md:px-margin-desktop max-w-container-max mx-auto scroll-reveal" id="about">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="space-y-8">
+<span class="text-secondary font-label-md tracking-widest uppercase">The Heritage</span>
+<h2 class="font-headline-lg text-headline-lg">Crafting Legacies Through Spice</h2>
+<p class="font-body-md text-body-md text-on-surface-variant leading-relaxed">
+                        Royal Spice Kitchen was born from a desire to resurrect the forgotten recipes of the grand Mughal courts. Our Master Chef, with three decades of experience in the spice markets of Old Delhi and the Michelin-starred kitchens of London, blends traditional slow-cooking techniques with modern molecular gastronomy.
+                    </p>
+<div class="flex items-center gap-6 p-6 glass-card rounded-xl">
+<img class="w-20 h-20 rounded-full object-cover border-2 border-secondary" alt="A professional portrait of a senior chef in clean white attire, wearing a look of passion and expertise. The lighting is dramatic and focused, highlighting the details of his face against a dark, moody kitchen background. The style is sophisticated and high-end, reflecting the royal branding of the restaurant." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZeTy2K0eiHOmDagA8tS9qTHCBRChFgLgmylg1HWxiRDPFB-3zfxUZ1JgYOcMWqc1lj6SoQFuinUatKHy8UG25OZOpYTrYna8tEZ9K5t335TS8U59P63p_oriu1-M5ONgsM-AKpMT8FY3Qa_pLXDxo8pN2hjWuFBeMj7lO3D0pHyuUFC848GIvbuA0pWQ-uBLQlM1WKzACFqJJ5Smz9VR_wkrAdfEgqCKrbPK1Qd0KPqB3ikbKqaApMJ-yP93x0UdL9SvYy3lvZH4"/>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-white">Chef Vikram Singh</h4>
+<p class="font-label-md text-on-surface-variant">Executive Culinary Director</p>
+</div>
+</div>
+</div>
+<div class="relative mt-8 md:mt-0">
+<div class="absolute -top-4 -left-4 w-24 h-24 border-t-2 border-l-2 border-secondary/40"></div>
+<img class="rounded-lg shadow-2xl relative z-10 w-full" alt="An elegant, dimly lit restaurant interior showing a private dining alcove. The furniture is high-end dark wood with plush charcoal upholstery. Subtle gold accents on the table settings catch the warm ambient light. A crystal glass partition provides a blurred, glassmorphic view of the main dining hall, emphasizing a sense of exclusivity and prestige." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAxBUsJuu5jAFSfMhDAZOldSsnDVYlmpOfsoTCw6sZMyR7_Hvc_uVacsohindcQiuwJPPd_BW0t5jmqM2HUd3owIgnXrnpsAhWh4Emlo47VTQGwpZ0LUYdj7QAFL8qm9kANWck9Py4Xs2YJfO9_XctKsi81REpb_5oIH--fRiZSe0kinpYJIMbAUvJQgNWU1WamirmFYN7Mgvj_ubRcINuA1lhoBz5bkD31pIwdiZmIQaOteML-WzgYpJzS1zQBi9Jo5IBMPFBGecs"/>
+<div class="absolute -bottom-4 -right-4 w-24 h-24 border-b-2 border-r-2 border-secondary/40"></div>
+</div>
+</div>
+</section>
+<!-- Featured Dishes -->
+<section class="py-section-gap bg-surface-container-lowest scroll-reveal" id="menu">
+<div class="px-6 md:px-margin-desktop max-w-container-max mx-auto text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">Our Signature Creations</h2>
+<p class="font-body-md text-on-surface-variant max-w-xl mx-auto">Explore the dishes that defined our reputation, each a masterpiece of balance and intensity.</p>
+</div>
+<div class="px-6 md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Dish 1 -->
+<div class="glass-card glass-card-hover rounded-xl overflow-hidden group">
+<div class="h-64 overflow-hidden relative">
+<span class="absolute top-4 left-4 bg-background/80 backdrop-blur-md text-secondary border border-secondary/50 px-3 py-1 rounded-full text-[11px] font-label-md uppercase tracking-wider z-20">Signature</span>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="A premium close-up shot of a Signature Saffron Biryani served in a traditional copper pot. The grains of rice are perfectly distinct, colored with natural saffron yellow and white. Topped with golden fried onions, fresh green herbs, and succulent pieces of marinated meat. The lighting is warm and selective, highlighting the steam and textures." src="https://lh3.googleusercontent.com/aida-public/AB6AXuD8H8rcekBoxKRRNTsJ8AILo8rGHjRJV12kif2jK90fwC4RjE36xKIrOMHRAV9cXSH20TM2V0sxdLHcgUu5cokOPuU1dbu6cQiVfTIhcmwZVnHCCRKurmY37GoqT64Kd0_WWmL8-ofQJcdll9BQVNkPxCe9XS762Kty4N7MxVF3ktaaz-lXHGbuKMP7Bg5qftHOIxYfYHIlYnT26pnJLJ5g4Jw3KFr6Wdcyb6Evztavs7wOUt9Q-Y4cNrBkVUDjZTFDQUvjyPPuTm4"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-sm text-headline-sm">Saffron Royal Biryani</h3>
+<span class="text-secondary font-bold">$32</span>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6 h-12 overflow-hidden">Long-grain basmati infused with 24-hour aged spices and Grade-A saffron.</p>
+<button class="w-full bg-primary-container text-white py-3 rounded-lg font-label-md hover:bg-[#a8142c] hover:shadow-[0_0_12px_rgba(233,195,73,0.35)] transition-all duration-300 active:scale-98">Order Now</button>
+</div>
+</div>
+<!-- Dish 2 -->
+<div class="glass-card glass-card-hover rounded-xl overflow-hidden group">
+<div class="h-64 overflow-hidden relative">
+<span class="absolute top-4 left-4 bg-background/80 backdrop-blur-md text-secondary border border-secondary/50 px-3 py-1 rounded-full text-[11px] font-label-md uppercase tracking-wider z-20">Chef's Special</span>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="An artisanal plating of Tandoori Lamb Chops. The meat is charred to perfection with a rich red spice rub. Garnished with micro-greens and a swirl of vibrant green mint chutney. The plate is a dark matte ceramic, creating a high-contrast luxury look. Warm golden lighting emphasizes the succulent texture of the lamb." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBC18BrDFQoNp7VLj2NqYzIwcUI_ggrToRRzvDavmfeNZAUlHVx5U4YCnd-QoC737ZHUj5p1PRIXzuwtgzkaj82WcibQQ6vDoPGk14BxjhS_LoI90Wmt-Cp9WaCl9LPbkGx0umUOasdzG-seOKKf0MihBs00n-HK_iN1k5sKca7ijd115hQH2f2SzW2tYBAeXOe9A_qMYSqKb-gij6PUJrS7M3rPRss5e1JFo4_mO_tn_wN9CFt9HbMEIof7sGTOfK_Sl0WRAVOzgk"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-sm text-headline-sm">Tandoori Lamb Chops</h3>
+<span class="text-secondary font-bold">$45</span>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6 h-12 overflow-hidden">Australian lamb marinated in hung curd and our secret 12-spice blend.</p>
+<button class="w-full bg-primary-container text-white py-3 rounded-lg font-label-md hover:bg-[#a8142c] hover:shadow-[0_0_12px_rgba(233,195,73,0.35)] transition-all duration-300 active:scale-98">Order Now</button>
+</div>
+</div>
+<!-- Dish 3 -->
+<div class="glass-card glass-card-hover rounded-xl overflow-hidden group">
+<div class="h-64 overflow-hidden relative">
+<span class="absolute top-4 left-4 bg-background/80 backdrop-blur-md text-secondary border border-secondary/50 px-3 py-1 rounded-full text-[11px] font-label-md uppercase tracking-wider z-20">Vegetarian</span>
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" alt="A luxurious bowl of Truffle Malai Kofta. Soft cheese dumplings swimming in a silky, cream-colored gravy with visible flecks of black truffle. Topped with a drizzle of infused oil and delicate edible gold leaf. The scene is shot with a shallow depth of field against a dark, textured background." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDgfE80AnFME0JJnGXMRiu0F5JeqR_slRZWb_KJkrtDcf-5uTQj48P-z-KL2xXTiLvSvg3SOyCzjbsWYF7GNE_xOVOBCXIvONoiWss3nHKrq2mTu5q7SWGMAnnvcyF62hbJIMGv7sFjVzevcQR-1cBvbaaAgic8QpnVmL2o7d4NruodxzceQVFeLxyrxY5DuyFR3jvbb2pE9715l1NZTG5RGHpxKKdri562r7wakbgfk8DJhmPQzn1hzV4XjEPixQefGOASiYDusF4"/>
+</div>
+<div class="p-6">
+<div class="flex justify-between items-start mb-2">
+<h3 class="font-headline-sm text-headline-sm">Truffle Malai Kofta</h3>
+<span class="text-secondary font-bold">$28</span>
+</div>
+<p class="font-body-md text-on-surface-variant mb-6 h-12 overflow-hidden">Paneer dumplings in a velvety cashew gravy infused with black truffle oil.</p>
+<button class="w-full bg-primary-container text-white py-3 rounded-lg font-label-md hover:bg-[#a8142c] hover:shadow-[0_0_12px_rgba(233,195,73,0.35)] transition-all duration-300 active:scale-98">Order Now</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose Us (Icon Cards) -->
+<section class="py-section-gap px-6 md:px-margin-desktop max-w-container-max mx-auto scroll-reveal">
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-gutter">
+<div class="p-8 glass-card glass-card-hover rounded-xl text-center flex flex-col items-center">
+<span class="material-symbols-outlined text-secondary text-5xl mb-4">eco</span>
+<h4 class="font-headline-sm text-headline-sm mb-2">Fresh Ingredients</h4>
+<p class="font-body-md text-on-surface-variant">Farm-to-table spices and organic produce sourced daily.</p>
+</div>
+<div class="p-8 glass-card glass-card-hover rounded-xl text-center flex flex-col items-center">
+<span class="material-symbols-outlined text-secondary text-5xl mb-4">restaurant_menu</span>
+<h4 class="font-headline-sm text-headline-sm mb-2">Expert Chefs</h4>
+<p class="font-body-md text-on-surface-variant">Masters of traditional techniques and modern flair.</p>
+</div>
+<div class="p-8 glass-card glass-card-hover rounded-xl text-center flex flex-col items-center">
+<span class="material-symbols-outlined text-secondary text-5xl mb-4">bolt</span>
+<h4 class="font-headline-sm text-headline-sm mb-2">Fast Service</h4>
+<p class="font-body-md text-on-surface-variant">Efficiency without compromising our slow-cooked quality.</p>
+</div>
+<div class="p-8 glass-card glass-card-hover rounded-xl text-center flex flex-col items-center">
+<span class="material-symbols-outlined text-secondary text-5xl mb-4">event_seat</span>
+<h4 class="font-headline-sm text-headline-sm mb-2">Cozy Atmosphere</h4>
+<p class="font-body-md text-on-surface-variant">An ambiance designed for intimacy and royal comfort.</p>
+</div>
+</div>
+</section>
+<!-- Gallery Section -->
+<section class="py-section-gap scroll-reveal" id="gallery">
+<div class="px-6 md:px-margin-desktop max-w-container-max mx-auto text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg mb-4">The Experience</h2>
+<p class="font-body-md text-on-surface-variant">A visual journey through our kitchen and dining hall.</p>
+</div>
+<div class="px-6 md:px-margin-desktop max-w-container-max mx-auto masonry-grid">
+<div class="masonry-item-tall rounded-lg overflow-hidden border border-secondary/10 shadow-lg">
+<img class="w-full h-full object-cover hover:scale-110 transition-all duration-700" alt="A vertical shot of a beautifully decorated restaurant entrance with carved wooden doors and warm backlighting. The aesthetic is traditional yet modern, with clean lines and premium materials. Soft shadows and a dark color palette create a welcoming yet mysterious atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCETGfZzuJQn10pbDMozrSVapaGVrDE_n9oZlddzCjWzsFX5-6Mki__m6333Od9LxlcfgVeLHJMUVCb6n0IvUNDd6dWL9K301yEfZ6RiJfP19he8kiJno0avKvTlQiHJUZXD3eDlK5LrJ5mZ_YV2thleWkqDz2qgsgRcrjWZR1j9EoWH2i5HtR506crSgLnVn3KSjjMuZ0Ad6Lwp-GASWW0gVpX8eNJ6Rk2m4IWCN_fx2uXV7RzsoiLReJ2kbMe8JS-B2QT96cXqSg"/>
+</div>
+<div class="masonry-item-wide rounded-lg overflow-hidden border border-secondary/10 shadow-lg">
+<img class="w-full h-full object-cover hover:scale-110 transition-all duration-700" alt="A wide cinematic shot of the main dining room during a busy evening. The lighting is low and warm, with gold accents reflecting off glassware. Guests are seen as blurred silhouettes, emphasizing the privacy and moody atmosphere of the high-end establishment." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBhJK_AFpeT3e45AZ3YZ9JKweoFrPk31wCHqY7R3dQzceWbfzv3kME-CEuom8uI1k8oyuThSAMRzWaJhsxTqYYZoIuG3aaPLwqZnDI7JRlBeMYp_uB_l2igb9BClelkY3aIapjHdZrj00hzDiiWhHz6nvJJxUGp8mE2O8YIjE1UIsxy5r2aeMGOTI85qGPi7PRx_zCSaekVP4fABAb6r4nuMWTNXoBPN42m_VPsN-kA8rh-Cq6XObxTfa6N9Jzz-tSiMhMN-GM3JO0"/>
+</div>
+<div class="rounded-lg overflow-hidden border border-secondary/10 shadow-lg">
+<img class="w-full h-full object-cover hover:scale-110 transition-all duration-700" alt="Close-up of a chef's hand dusting bright red chili powder over a steaming dish. The focus is sharp on the falling particles, creating a sense of action and freshness. The background is a dark, professional kitchen with stainless steel accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDIJaDbQ5IOQH9cnMOu_AonXI5Ti6UKR6sSM90X6a57KqKAgHEEzwyXIvZQfFQvs5pPXMPbr5Hwaz0bMcE1OokVM_FFNZ-XIHHMBw27QYtatEj3gACUygxLvKcdNTQv2GnLypufFljo1SO5BZxJmyy0aTUPuLQJvyGXGQTRu4tyBWq0GWjSUfv70foW8fwvHftdAr2qLxgRH0cTovHYRtGvuTZatsLWpRDp6sAx6P__CBcNfKNRCjIGrpMA6RXWRnz5D2dotPhastQ"/>
+</div>
+<div class="masonry-item-tall rounded-lg overflow-hidden border border-secondary/10 shadow-lg">
+<img class="w-full h-full object-cover hover:scale-110 transition-all duration-700" alt="A vertical composition featuring a set of artisanal dessert jars with layers of saffron cream and nuts. The presentation is modern glassmorphism in practice, with clear containers showing rich textures. Soft bokeh lighting in the background adds to the luxury feel." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAyi9SxkLwJ0j7od3IigNe-NTRPDQVlGQdFuYZ2kmJNBQn2bmAkabiwLC4-gm1SsKiYcbjOeM4IszfZ6jRlVUrowXf-PEX5EQeYWHZYoUfngLqrzf1YYJvvrRxbYtjhKvFYkcWiyklBd0B7wKdGwp4FMXd0WE4T-mkpl2lL2ep2Ta92cTeIjDIxNWflB4KJ8ZCbVTMEHNkj97boC9YRdfJltALSmx322lK4UpQADwYjId_dzoUUFhF1FvSIBlVo83tJL--IZp2a5io"/>
+</div>
+</div>
+</section>
+<!-- Reservation Section -->
+<section class="py-section-gap bg-surface-container-low scroll-reveal" id="reservation">
+<div class="px-6 md:px-margin-desktop max-w-container-max mx-auto grid grid-cols-1 md:grid-cols-2 gap-gutter items-center">
+<div class="mb-10 md:mb-0">
+<h2 class="font-headline-lg text-headline-lg mb-6">Reserve Your Throne</h2>
+<p class="font-body-md text-on-surface-variant mb-8 leading-relaxed">Secure your place at our table for an unforgettable dining experience. For groups larger than 10, please contact our concierge directly.</p>
+<div class="space-y-4">
+<div class="flex items-center gap-4 text-secondary">
+<span class="material-symbols-outlined">call</span>
+<span class="font-label-md">+1 (555) ROYAL-SPICE</span>
+</div>
+<div class="flex items-center gap-4 text-secondary">
+<span class="material-symbols-outlined">mail</span>
+<span class="font-label-md">concierge@royalspice.kitchen</span>
+</div>
+</div>
+</div>
+<div class="glass-card p-8 md:p-10 rounded-2xl shadow-2xl">
+<form id="booking-form" class="grid grid-cols-1 sm:grid-cols-2 gap-6" novalidate>
+<div class="sm:col-span-2">
+<label class="block font-label-md mb-2 text-on-surface-variant" for="fullname">Full Name</label>
+<input id="fullname" name="fullname" class="w-full royal-input text-white p-3 rounded-t-md placeholder-on-surface-variant/40" placeholder="e.g. James Alexander" type="text" required/>
+<span class="text-error text-xs font-label-md mt-1 hidden" id="error-fullname">Please enter your full name.</span>
+</div>
+<div>
+<label class="block font-label-md mb-2 text-on-surface-variant" for="booking-date">Date</label>
+<input id="booking-date" name="date" class="w-full royal-input text-white p-3 rounded-t-md cursor-pointer" type="date" required/>
+<span class="text-error text-xs font-label-md mt-1 hidden" id="error-date">Please select a valid date.</span>
+</div>
+<div>
+<label class="block font-label-md mb-2 text-on-surface-variant" for="booking-time">Time</label>
+<input id="booking-time" name="time" class="w-full royal-input text-white p-3 rounded-t-md cursor-pointer" type="time" required/>
+<span class="text-error text-xs font-label-md mt-1 hidden" id="error-time">Please select a time.</span>
+</div>
+<div>
+<label class="block font-label-md mb-2 text-on-surface-variant" for="booking-guests">Guests</label>
+<select id="booking-guests" name="guests" class="w-full royal-input text-white p-3 rounded-t-md cursor-pointer">
+<option value="2">2 Persons</option>
+<option value="4">4 Persons</option>
+<option value="6+">6+ Persons</option>
+</select>
+</div>
+<div class="flex items-end">
+<button type="submit" class="w-full bg-primary-container text-white py-4 rounded-lg font-label-md hover:bg-[#a8142c] hover:shadow-[0_0_15px_rgba(233,195,73,0.5)] hover:scale-[1.02] active:scale-[0.98] transition-all duration-300 shadow-lg text-center">Confirm Booking</button>
+</div>
+<div class="sm:col-span-2">
+<div id="form-message" class="p-4 rounded-lg font-label-md text-sm text-center hidden"></div>
+</div>
+</form>
+</div>
+</div>
+</section>
+<!-- FAQ Section -->
+<section class="py-section-gap px-6 md:px-0 max-w-3xl mx-auto scroll-reveal">
+<h2 class="font-headline-lg text-headline-lg text-center mb-16">Frequently Asked Questions</h2>
+<div class="space-y-4">
+<details class="glass-card rounded-lg group" open="">
+<summary class="p-6 cursor-pointer font-headline-sm flex justify-between items-center list-none select-none">
+<span>Do you offer vegan options?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform text-secondary">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant font-body-md border-t border-secondary/10 pt-4 mt-2">
+                        Yes, we have a dedicated 'Royal Greens' menu featuring plant-based interpretations of traditional recipes, prepared with the same artisan care.
+                    </div>
+</details>
+<details class="glass-card rounded-lg group">
+<summary class="p-6 cursor-pointer font-headline-sm flex justify-between items-center list-none select-none">
+<span>What is the dress code?</span>
+<span class="material-symbols-outlined group-open:rotate-180 transition-transform text-secondary">expand_more</span>
+</summary>
+<div class="px-6 pb-6 text-on-surface-variant font-body-md border-t border-secondary/10 pt-4 mt-2">
+                        To maintain our royal atmosphere, we recommend Smart Casual attire. We kindly ask guests to refrain from athletic wear.
+                    </div>
+</details>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer id="contact" class="bg-surface-container-lowest border-t border-outline-variant/30 py-section-gap">
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-gutter px-6 md:px-margin-desktop max-w-container-max mx-auto">
+<div class="space-y-6">
+<h3 class="font-headline-sm text-headline-sm text-secondary">Royal Spice Kitchen</h3>
+<p class="font-body-md text-on-surface-variant">Redefining the heritage of spice for the modern connoisseur.</p>
+<div class="flex gap-4">
+<a class="text-secondary hover:opacity-70 transition-opacity" href="#" aria-label="Website"><span class="material-symbols-outlined">public</span></a>
+<a class="text-secondary hover:opacity-70 transition-opacity" href="#" aria-label="Instagram"><span class="material-symbols-outlined">photo_camera</span></a>
+<a class="text-secondary hover:opacity-70 transition-opacity" href="#" aria-label="Chat"><span class="material-symbols-outlined">chat</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-label-md text-white mb-6 uppercase tracking-wider">Quick Links</h4>
+<ul class="space-y-4 font-label-md text-on-surface-variant">
+<li><a class="hover:text-secondary transition-all" href="#">Privacy Policy</a></li>
+<li><a class="hover:text-secondary transition-all" href="#">Terms of Service</a></li>
+<li><a class="hover:text-secondary transition-all" href="#">Careers</a></li>
+<li><a class="hover:text-secondary transition-all" href="#">Feedback</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-white mb-6 uppercase tracking-wider">Opening Hours</h4>
+<ul class="space-y-4 font-label-md text-on-surface-variant">
+<li>Mon - Thu: 5pm - 11pm</li>
+<li>Fri - Sat: 12pm - 12am</li>
+<li>Sunday: 12pm - 10pm</li>
+</ul>
+</div>
+<div>
+<h4 class="font-label-md text-white mb-6 uppercase tracking-wider">Location</h4>
+<p class="font-label-md text-on-surface-variant mb-4 leading-relaxed">123 Culinary Palace, Marble Arch, London, W1H 7AL</p>
+<a href="https://maps.google.com/?q=123+Culinary+Palace,+Marble+Arch,+London,+W1H+7AL" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-secondary text-background px-6 py-3 rounded-full font-label-md hover:scale-105 active:scale-95 transition-all duration-300 shadow-md">
+<span class="material-symbols-outlined text-sm">map</span> View on Map
+</a>
+</div>
+</div>
+<div class="mt-16 text-center border-t border-outline-variant/10 pt-8 px-6">
+<p class="font-label-md text-on-surface-variant opacity-60">© 2024 Royal Spice Kitchen. All rights reserved.</p>
+</div>
+</footer>
+
+<!-- Order Modal -->
+<div id="order-modal" class="fixed inset-0 z-50 flex items-center justify-center p-4 hidden animate-fade-in" aria-modal="true" role="dialog">
+    <!-- Backdrop overlay -->
+    <div id="order-modal-overlay" class="absolute inset-0 bg-black/70 backdrop-blur-sm transition-opacity"></div>
+    <!-- Modal panel -->
+    <div class="relative w-full max-w-md bg-surface-container-lowest border border-secondary/20 shadow-2xl rounded-2xl p-8 z-10 scale-95 transition-all duration-300">
+        <button id="order-modal-close" class="absolute top-4 right-4 w-8 h-8 flex items-center justify-center border border-secondary/20 rounded-full text-secondary hover:bg-surface-container transition-colors" aria-label="Close">
+            <span class="material-symbols-outlined text-sm">close</span>
+        </button>
+        <div class="text-center mb-6">
+            <span class="text-secondary font-label-md tracking-widest uppercase text-xs">Place an Order</span>
+            <h3 class="font-headline-sm text-headline-sm text-white mt-1" id="order-item-title">Saffron Royal Biryani</h3>
+            <p class="text-secondary font-bold text-lg mt-1" id="order-item-price">$32</p>
+        </div>
+        <form id="order-form" class="space-y-4" novalidate>
+            <div>
+                <label class="block font-label-md mb-1.5 text-on-surface-variant text-xs" for="order-name">Your Name</label>
+                <input id="order-name" name="name" class="w-full royal-input text-white p-2.5 rounded-t-md text-sm placeholder-on-surface-variant/30" placeholder="e.g. Liam Smith" type="text" required/>
+                <span class="text-error text-[10px] font-label-md mt-1 hidden" id="error-order-name">Please enter your name.</span>
+            </div>
+            <div>
+                <label class="block font-label-md mb-1.5 text-on-surface-variant text-xs" for="order-details">Table Number or Address</label>
+                <input id="order-details" name="details" class="w-full royal-input text-white p-2.5 rounded-t-md text-sm placeholder-on-surface-variant/30" placeholder="e.g. Table 4 or 45 Park Lane" type="text" required/>
+                <span class="text-error text-[10px] font-label-md mt-1 hidden" id="error-order-details">Please enter table number or address.</span>
+            </div>
+            <div>
+                <label class="block font-label-md mb-1.5 text-on-surface-variant text-xs" for="order-phone">Phone Number</label>
+                <input id="order-phone" name="phone" class="w-full royal-input text-white p-2.5 rounded-t-md text-sm placeholder-on-surface-variant/30" placeholder="e.g. +123456789" type="tel" required/>
+                <span class="text-error text-[10px] font-label-md mt-1 hidden" id="error-order-phone">Please enter your phone number.</span>
+            </div>
+            <div>
+                <label class="block font-label-md mb-1.5 text-on-surface-variant text-xs" for="order-notes">Special Instructions (Optional)</label>
+                <textarea id="order-notes" name="notes" class="w-full royal-input text-white p-2.5 rounded-t-md text-sm placeholder-on-surface-variant/30 h-20 resize-none" placeholder="e.g. Extra saffron, medium spicy..."></textarea>
+            </div>
+            <button type="submit" class="w-full bg-primary-container text-white py-3.5 rounded-lg font-label-md hover:bg-[#a8142c] hover:shadow-[0_0_15px_rgba(233,195,73,0.5)] active:scale-[0.98] transition-all duration-300 shadow-lg flex items-center justify-center gap-2 mt-6">
+                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                    <path d="M12.012 2c-5.506 0-9.989 4.478-9.99 9.984a9.96 9.96 0 001.333 4.993L2 22l5.233-1.371a9.936 9.936 0 004.777 1.224h.005c5.505 0 9.988-4.478 9.989-9.985 0-2.669-1.038-5.176-2.926-7.067C17.191 2.911 14.683 2 12.012 2zm5.725 14.004c-.314.441-1.082.85-1.488.882-.4.032-.788.163-2.484-.509-2.17-.86-3.562-3.056-3.67-3.199-.108-.144-.881-1.169-.881-2.228 0-1.06.551-1.58.747-1.787.195-.207.43-.263.573-.263.143 0 .287.006.412.013.135.008.318-.052.497.378.185.445.632 1.536.686 1.649.054.112.09.243.013.394-.076.151-.151.246-.299.418-.147.172-.312.385-.445.517-.147.147-.3.308-.13.597.17.288.756 1.246 1.618 2.01.11.098.223.197.337.291.986.815 1.748 1.054 2.022.92.274-.134.43-.308.6-.497.17-.19.054-.356-.053-.464-.108-.108-.862-.852-.992-.942-.13-.09-.26-.135-.39-.045-.13.09-.526.653-.645.787-.12.134-.239.146-.464.032-.225-.114-.949-.35-1.808-1.117-.667-.595-1.117-1.33-1.247-1.556-.13-.226-.014-.347.1-.46.1-.101.226-.263.338-.395.112-.132.15-.226.225-.376.075-.15.038-.282-.019-.395-.056-.113-.507-1.222-.695-1.674-.183-.44-.383-.376-.526-.383-.135-.006-.29-.008-.445-.008a.853.853 0 00-.618.289c-.213.23-1.082 1.058-1.082 2.58 0 1.52 1.102 2.99 1.25 3.19.15.2 2.169 3.313 5.255 4.643.734.316 1.307.505 1.752.646.737.234 1.409.201 1.94.122.592-.088 1.815-.742 2.072-1.46.256-.718.256-1.332.18-1.46-.076-.128-.276-.205-.59-.364z"/>
+                </svg>
+                Send Order via WhatsApp
+            </button>
+        </form>
+    </div>
+</div>
+
+<script>
+        // Intersection Observer for scroll reveal animations
+        const observerOptions = {
+            threshold: 0.15,
+            rootMargin: "0px 0px -50px 0px"
+        };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                    observer.unobserve(entry.target); // Reveal only once
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.scroll-reveal').forEach(el => {
+            el.classList.add('transition-all', 'duration-[1200ms]', 'ease-out', 'opacity-0', 'translate-y-8');
+            observer.observe(el);
+        });
+
+        // Mobile Navigation Drawer Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileDrawer = document.getElementById('mobile-drawer');
+        const mobileDrawerClose = document.getElementById('mobile-drawer-close');
+        const mobileDrawerOverlay = document.getElementById('mobile-drawer-overlay');
+        const mobileLinks = mobileDrawer.querySelectorAll('a');
+        
+        // Hamburger spans
+        const hamburgerTop = document.getElementById('hamburger-top');
+        const hamburgerMid = document.getElementById('hamburger-mid');
+        const hamburgerBottom = document.getElementById('hamburger-bottom');
+
+        function openDrawer() {
+            mobileDrawer.classList.remove('translate-x-full');
+            mobileDrawer.setAttribute('aria-hidden', 'false');
+            mobileDrawerOverlay.classList.remove('opacity-0');
+            mobileDrawerOverlay.classList.add('opacity-100');
+            document.body.classList.add('overflow-hidden');
+            
+            // Hamburger morph to X
+            hamburgerTop.classList.add('rotate-45', 'translate-y-2');
+            hamburgerMid.classList.add('opacity-0');
+            hamburgerBottom.classList.add('-rotate-45', '-translate-y-2');
+        }
+
+        function closeDrawer() {
+            mobileDrawer.classList.add('translate-x-full');
+            mobileDrawer.setAttribute('aria-hidden', 'true');
+            mobileDrawerOverlay.classList.remove('opacity-100');
+            mobileDrawerOverlay.classList.add('opacity-0');
+            document.body.classList.remove('overflow-hidden');
+            
+            // Hamburger morph back to burger
+            hamburgerTop.classList.remove('rotate-45', 'translate-y-2');
+            hamburgerMid.classList.remove('opacity-0');
+            hamburgerBottom.classList.remove('-rotate-45', '-translate-y-2');
+        }
+
+        mobileMenuBtn.addEventListener('click', openDrawer);
+        mobileDrawerClose.addEventListener('click', closeDrawer);
+        mobileDrawerOverlay.addEventListener('click', closeDrawer);
+        mobileLinks.forEach(link => link.addEventListener('click', closeDrawer));
+
+        // Booking Form Validation and Success State
+        const bookingForm = document.getElementById('booking-form');
+        const formMessage = document.getElementById('form-message');
+
+        bookingForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Reset errors
+            let isValid = true;
+            const errors = ['fullname', 'date', 'time'];
+            errors.forEach(errId => {
+                document.getElementById(`error-${errId}`).classList.add('hidden');
+            });
+            
+            // Validate Full Name
+            const fullname = document.getElementById('fullname').value.trim();
+            if (!fullname) {
+                document.getElementById('error-fullname').classList.remove('hidden');
+                isValid = false;
+            }
+            
+            // Validate Date
+            const bookingDate = document.getElementById('booking-date').value;
+            if (!bookingDate) {
+                document.getElementById('error-date').textContent = "Please select a valid date.";
+                document.getElementById('error-date').classList.remove('hidden');
+                isValid = false;
+            } else {
+                const today = new Date();
+                today.setHours(0,0,0,0);
+                const enteredDate = new Date(bookingDate);
+                if (enteredDate < today) {
+                    document.getElementById('error-date').textContent = "Booking date cannot be in the past.";
+                    document.getElementById('error-date').classList.remove('hidden');
+                    isValid = false;
+                }
+            }
+            
+            // Validate Time
+            const bookingTime = document.getElementById('booking-time').value;
+            if (!bookingTime) {
+                document.getElementById('error-time').classList.remove('hidden');
+                isValid = false;
+            }
+            
+            if (isValid) {
+                const guests = document.getElementById('booking-guests').value;
+                // Show success state in secondary gold text and border
+                formMessage.className = "p-4 rounded-lg font-label-md text-sm text-center bg-secondary/10 text-secondary border border-secondary/30 mt-4";
+                formMessage.textContent = `Your table for ${guests} guests on ${bookingDate} at ${bookingTime} is successfully reserved. Welcome to royalty, ${fullname}!`;
+                formMessage.classList.remove('hidden');
+                
+                // Reset form
+                bookingForm.reset();
+                
+                // Hide message after 8 seconds
+                setTimeout(() => {
+                    formMessage.classList.add('hidden');
+                }, 8000);
+            }
+        });
+
+        // Single FAQ Accordion Toggle (Only one open at a time)
+        const faqDetails = document.querySelectorAll('details');
+        faqDetails.forEach(details => {
+            details.addEventListener('click', function(e) {
+                if (!this.hasAttribute('open')) {
+                    faqDetails.forEach(otherDetails => {
+                        if (otherDetails !== this) {
+                            otherDetails.removeAttribute('open');
+                        }
+                    });
+                }
+            });
+        });
+
+        // Scroll Spy to update active navigation links on scroll
+        const spySections = document.querySelectorAll('section, footer');
+        const desktopLinks = document.querySelectorAll('nav ul li a');
+        const mobileDrawerLinks = document.querySelectorAll('#mobile-drawer ul li a');
+
+        function updateActiveLink() {
+            let currentSectionId = 'home';
+            const scrollPosition = window.scrollY || window.pageYOffset || document.documentElement.scrollTop;
+
+            spySections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                // Offset by header height (80px) to trigger accurately
+                if (scrollPosition >= (sectionTop - 100)) {
+                    if (section.id) {
+                        currentSectionId = section.id;
+                    }
+                }
+            });
+
+            // Special case: if scrolled to the very bottom, highlight Contact (footer)
+            if ((window.innerHeight + window.scrollY) >= (document.documentElement.scrollHeight - 60)) {
+                currentSectionId = 'contact';
+            }
+
+            // Update Desktop Links
+            desktopLinks.forEach(link => {
+                const href = link.getAttribute('href');
+                if (href === `#${currentSectionId}`) {
+                    link.className = "font-label-md text-label-md text-secondary border-b-2 border-secondary pb-1 transition-all duration-300";
+                } else {
+                    link.className = "font-label-md text-label-md text-on-surface-variant hover:text-secondary pb-1 border-b-2 border-transparent hover:border-secondary transition-all duration-300";
+                }
+            });
+
+            // Update Mobile Links
+            mobileDrawerLinks.forEach(link => {
+                const href = link.getAttribute('href');
+                if (href === `#${currentSectionId}`) {
+                    link.className = "font-label-md text-label-md text-secondary block pb-2 border-b border-secondary/30";
+                } else {
+                    link.className = "font-label-md text-label-md text-on-surface-variant hover:text-secondary block pb-2 border-b border-transparent hover:border-secondary/10 transition-colors";
+                }
+            });
+        }
+
+        window.addEventListener('scroll', updateActiveLink);
+        // Run once on load to set the initial active state
+        updateActiveLink();
+
+        // Order Now Button Handler and WhatsApp Redirect
+        const orderModal = document.getElementById('order-modal');
+        const orderModalOverlay = document.getElementById('order-modal-overlay');
+        const orderModalClose = document.getElementById('order-modal-close');
+        const orderForm = document.getElementById('order-form');
+        const orderItemTitle = document.getElementById('order-item-title');
+        const orderItemPrice = document.getElementById('order-item-price');
+
+        // WhatsApp Redirect Number (Change to your restaurant's WhatsApp number with country code, no spaces or special characters)
+        const RESTAURANT_WHATSAPP_NUMBER = '15557692577'; 
+
+        let selectedItem = '';
+        let selectedPrice = '';
+
+        // Attach click listeners to all "Order Now" buttons
+        document.querySelectorAll('#menu button').forEach(button => {
+            button.addEventListener('click', function() {
+                const card = this.closest('.glass-card');
+                selectedItem = card.querySelector('h3').textContent;
+                selectedPrice = card.querySelector('.text-secondary.font-bold').textContent;
+                
+                // Populate modal details
+                orderItemTitle.textContent = selectedItem;
+                orderItemPrice.textContent = selectedPrice;
+                
+                // Open modal with smooth scale transition
+                orderModal.classList.remove('hidden');
+                setTimeout(() => {
+                    orderModal.querySelector('.relative').classList.remove('scale-95');
+                    orderModal.querySelector('.relative').classList.add('scale-100');
+                }, 10);
+                document.body.classList.add('overflow-hidden');
+            });
+        });
+
+        function closeOrderModal() {
+            orderModal.querySelector('.relative').classList.remove('scale-100');
+            orderModal.querySelector('.relative').classList.add('scale-95');
+            setTimeout(() => {
+                orderModal.classList.add('hidden');
+            }, 150);
+            document.body.classList.remove('overflow-hidden');
+            orderForm.reset();
+            
+            // Hide errors
+            ['name', 'details', 'phone'].forEach(field => {
+                document.getElementById(`error-order-${field}`).classList.add('hidden');
+            });
+        }
+
+        orderModalClose.addEventListener('click', closeOrderModal);
+        orderModalOverlay.addEventListener('click', closeOrderModal);
+
+        orderForm.addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            let isValid = true;
+            const fields = ['name', 'details', 'phone'];
+            fields.forEach(field => {
+                document.getElementById(`error-order-${field}`).classList.add('hidden');
+            });
+            
+            const name = document.getElementById('order-name').value.trim();
+            if (!name) {
+                document.getElementById('error-order-name').classList.remove('hidden');
+                isValid = false;
+            }
+            
+            const details = document.getElementById('order-details').value.trim();
+            if (!details) {
+                document.getElementById('error-order-details').classList.remove('hidden');
+                isValid = false;
+            }
+            
+            const phone = document.getElementById('order-phone').value.trim();
+            if (!phone) {
+                document.getElementById('error-order-phone').classList.remove('hidden');
+                isValid = false;
+            }
+            
+            if (isValid) {
+                const notes = document.getElementById('order-notes').value.trim() || 'None';
+                
+                // Construct the WhatsApp message text
+                const messageText = `👑 *Royal Spice Kitchen - New Order* 👑\n\n` +
+                                    `🍛 *Item:* ${selectedItem}\n` +
+                                    `💰 *Price:* ${selectedPrice}\n\n` +
+                                    `👤 *Customer Name:* ${name}\n` +
+                                    `📍 *Table/Address:* ${details}\n` +
+                                    `📞 *Phone Number:* ${phone}\n` +
+                                    `📝 *Special Instructions:* ${notes}\n\n` +
+                                    `Thank you for ordering with royalty! ✨`;
+                                    
+                // Encode message for URL
+                const encodedMessage = encodeURIComponent(messageText);
+                
+                // Redirect to WhatsApp API
+                const whatsappUrl = `https://wa.me/${RESTAURANT_WHATSAPP_NUMBER}?text=${encodedMessage}`;
+                window.open(whatsappUrl, '_blank');
+                
+                // Close modal
+                closeOrderModal();
+            }
+        });
+    </script>
+</body></html>
